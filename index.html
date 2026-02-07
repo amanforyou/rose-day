@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Realistic Rose 🌹</title>
+<link rel="stylesheet" href="styles.css">
+
+
+</head>
+
+<body>
+
+
+<div class="pic-ctn">
+    <img src="WhatsApp Image 2026-02-07 at 10.44.08 AM.jpeg" alt="" class="pic">
+    <img src="WhatsApp Image 2026-02-07 at 10.49.05 AM.jpeg" alt="" class="pic">
+    <img src="WhatsApp Image 2026-02-07 at 10.49.44 AM.jpeg" alt="" class="pic">
+    <img src="WhatsApp Image 2026-02-07 at 10.55.03 AM.jpeg" alt="" class="pic">
+  </div>
+
+
+<div class="header ">
+  <p class="heading quintessential-regular">🌹 Happy Rose Day 🌹</p>
+  <p class="arizonia-regular">To my beautiful Rose I like calling you my sunflower more though you know why right?.</p>
+      <p>Hover on the rose and click on the rose petals.</p>
+</div>
+
+
+<div class="rose">
+ <div class="petal p1 blob"></div>
+<div class="petal p2 blob"></div>
+<div class="petal p3 blob"></div>
+<div class="petal p4 blob"></div>
+<div class="petal p5 blob"></div>
+<div class="petal p6 blob"></div>
+<div class="petal p7 blob"></div>
+<div class="petal p8 blob"></div>
+<div class="petal p9 blob"></div>
+<div class="petal p10 blob"></div>
+<div class="petal p11 blob"></div>
+<div class="petal p12 blob"></div>
+<div class="petal p13 blob"></div>
+<div class="petal p14 blob"></div>
+<div class="petal p15 blob"></div>
+<div class="petal p16 blob"></div>
+<div class="petal p17 blob"></div>
+<div class="petal p18 blob"></div>
+<div class="petal p19 blob"></div>
+<div class="petal p20 blob"></div>
+<div class="petal p21 blob"></div>
+<div class="petal p22 blob"></div>
+<div class="petal p23 blob"></div>
+<div class="petal p24 blob"></div>
+<div class="petal p25 blob"></div>
+<div class="petal p26 blob"></div>
+<div class="petal p27 blob"></div>
+<div class="petal p28 blob"></div>
+<div class="petal p29 blob"></div>
+<div class="petal p30 blob"></div>
+<div class="petal p31 blob"></div>
+<div class="petal p32 blob"></div>
+<div class="petal p33 blob"></div>
+<div class="petal p34 blob"></div>
+<div class="petal p35 blob"></div>
+<div class="petal p36 blob"></div>
+  <div class="stem"></div>
+</div>
+
+<div class="memory-section">
+  <img class="img1 polaroid" src="Red_Rose_Rogue_Bouquet_Bookey_of_Roses_Red_rose_bookey.jpg" alt="memory1">
+  <img class="img2 polaroid"src="WhatsApp Image 2026-02-07 at 6.32.15 PM.jpeg" alt="memory2">
+</div>
+
+<script>
+const messages = [
+" I LOVE YOU ❤️🌹",
+" I want us to be together always 🤝💞",
+" I know I am annoying at times 😅👉👈",
+" I am missing you 🥺💭",
+" Sorry for my mistakes 🙇‍♂️💔",
+" I want you to be happy 😊🌸",
+" Hope your wishes come true ✨🌠",
+" Hope you are smiling after this 😄💫",
+" Your eyes look more pretty when you smile 👀💖",
+" I wish I could be with you right now 🫂🌙",
+" It could’ve been a real ROSE but yk 🌹😌",
+" I wanna hug you so badly 🤗❤️",
+" Want to spend this whole week with you someday 🗓️💑",
+" You make me so happy 😍✨",
+" Were you expecting this? 😏🎁",
+" Your happiness means everything to me 🫶💛",
+" Please take care of yourself 🩺💖",
+" Eat healthy and stay positive Love 🥗🌞",
+" I will be your CLOWN KING always 🤡👑",
+" You will be my Queen right? 👑❤️",
+" I love calling you chota haathi 🐘😂",
+" Your mask wala era was so pretty 😷💗",
+" I wish you get Happy when you see this 😊🌹",
+" I added some of my fav pictures in this page 📸💞",
+" You are so amazingly gorgeous yrr 😍🔥",
+" I wish I could stare at your cute face all day 🥰👀",
+"Wanna stay in your arms right now 🤍🫂",
+"I would grow a garden of roses for you 🌹🌹",
+"I wanna spoil my baby so much 🎁💝",
+" You are still smiling?? 😄👉👈",
+" Keep counting the petals hehe 🌸😉",
+" Listen to song CHALTE RAHO by BIG SCRATCH 🎧🎶",
+" I am all yours 💞🔒",
+" I am sorry for wishing you late ⏰💌",
+" HAPPY ROSE DAY LOVE 🌹❤️",
+" You are my SUNFLOWER 🌻✨"
+];
+
+for(let i=1;i<=36;i++){
+  document.querySelectorAll(".p"+i).forEach(petal=>{
+    petal.addEventListener("click",()=>{
+      alert(messages[i-1]);
+      petal.style.opacity="0";
+      setTimeout(()=>petal.remove(),300);
+    });
+  });
+}
+</script>
+
+
+</body>
+</html>
